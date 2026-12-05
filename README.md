@@ -24,3 +24,8 @@ KantinKita adalah sistem informasi pemesanan dan kasir kantin kampus yang diranc
 - `docs/kebutuhan-nonfungsional.md` — Daftar kebutuhan nonfungsional terukur.
 - `docs/user-stories.md` — Daftar user story beserta tingkat prioritasnya.
 - `docs/acceptance-criteria.md` — Kriteria penerimaan untuk pengujian fitur utama.
+
+**Cara Menjalankan atau Menggunakan Repositori**
+## Cara Menggunakan Repositori
+1. Lakukan kloning repositori ke komputer lokal menggunakan perintah:
+   git clone [https://github.com/](https://github.com/)vivirestuanggraini-hue/uts-kantinkita-23312144.git
